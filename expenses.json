@@ -1,0 +1,32 @@
+[
+    {
+        "name": "food",
+        "category": "food",
+        "amount": 500.0,
+        "date": "28-11-2026"
+    },
+    {
+        "name": "bus",
+        "category": "travel",
+        "amount": 100.0,
+        "date": "28-11-2026"
+    },
+    {
+        "name": "food",
+        "category": "food",
+        "amount": 50.0,
+        "date": "28-11-2026"
+    },
+    {
+        "name": "food",
+        "category": "biryani",
+        "amount": 500.0,
+        "date": "28-11-2026"
+    },
+    {
+        "name": "bus",
+        "category": "travel",
+        "amount": 100.0,
+        "date": "28-11-2026"
+    }
+]
